@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "Geo Moment Diary",
+    "slug": "geo-moment-diary",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#4A6FA5"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "android": {
+      "package": "com.unpab.geomomentdiary",
+      "permissions": [
+        "CAMERA",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION"
+      ]
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.unpab.geomomentdiary",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Aplikasi memerlukan akses kamera untuk mengambil foto momen.",
+        "NSLocationWhenInUseUsageDescription": "Aplikasi memerlukan akses lokasi untuk mencatat koordinat momen."
+      }
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "Aplikasi memerlukan akses kamera untuk mengambil foto momen."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Aplikasi memerlukan akses lokasi untuk mencatat koordinat momen."
+        }
+      ]
+    ]
+  }
+}
